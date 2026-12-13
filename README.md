@@ -8,4 +8,5 @@ no cookies, no tracking. Hosted on GitHub Pages; `CNAME` points it at intrasectb
 - `images/` – photos (credits in the page footer)
 - `favicon.svg` – icon
 
-To add a header photo: save it as `images/hero.jpg` (about 2400×1200 px). The page picks it up automatically.
+Header (`images/hero.jpg`, `images/hero-1200.jpg` for phones) and `images/frass.jpg` are AI-generated (Google Gemini);
+the footer says so. To change the header, replace both hero files (2:1, about 2400×1200 and 1200×600 px).
